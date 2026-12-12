@@ -15,3 +15,7 @@
 - [09_KINEMATIC_ALGORITHM](09_KINEMATIC_ALGORITHM.md)
 - [CAD archívum](../cad/legacy/README.md)
 - [Vizsgálati bizonyítékok](../tests/evidence/README.md)
+
+- [FreeCAD MCP előzmény-audit](11_FREECAD_MCP_AUDIT_2026-12-12.md)
+- [v0.2 kritikai koncepcióaudit és javítási javaslat](12_CONCEPT_CRITICAL_AUDIT_v0.2.md)
+- [v0.2 számítási bizonyítékok](../tests/evidence/v0.2/summary.json)

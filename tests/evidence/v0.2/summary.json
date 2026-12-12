@@ -1,0 +1,382 @@
+{
+  "status": "TEST_ONLY",
+  "config": {
+    "eyeOffset": 100,
+    "screenDistance": 650,
+    "downGazeDeg": 15,
+    "vesaOffset": 50,
+    "screenWidth": 620,
+    "screenHeight": 360,
+    "screenThickness": 60,
+    "postOld": [
+      215,
+      -430
+    ],
+    "postNew": [
+      480,
+      -400
+    ],
+    "postRadius": 30,
+    "trayPivotY": -330,
+    "trayLength": 600,
+    "trayWidth": 225,
+    "elbowRadius": 250,
+    "elbowToTrayRear": 150,
+    "structuralGapTarget": 15,
+    "armReachTarget": 900,
+    "baseWidth": 650,
+    "baseLength": 1400,
+    "backLength": 700
+  },
+  "monitor": {
+    "samples": 1803,
+    "centerX": [
+      -297.743,
+      650.501
+    ],
+    "centerZ": [
+      502.358,
+      931.784
+    ],
+    "vesaX": [
+      -269.064,
+      700.311
+    ],
+    "vesaZ": [
+      498,
+      962.273
+    ],
+    "oldReach": [
+      430,
+      648.403
+    ],
+    "newReach": [
+      400,
+      849.174
+    ],
+    "newReachWork": [
+      400,
+      456.658
+    ],
+    "tilt": [
+      -5,
+      55
+    ],
+    "yaw350": 28.301,
+    "yaw450": 34.695,
+    "selected": [
+      {
+        "a": 100,
+        "e": 650,
+        "ex": -14.391,
+        "ez": 657.49,
+        "cx": 633.136,
+        "cz": 600.839,
+        "vx": 682.946,
+        "vz": 596.481,
+        "oldReach": 635.51,
+        "newReach": 448.539,
+        "tilt": -5
+      },
+      {
+        "a": 110,
+        "e": 650,
+        "ex": -128.344,
+        "ez": 645.002,
+        "cx": 519.183,
+        "cz": 701.653,
+        "vx": 568.992,
+        "vz": 706.011,
+        "oldReach": 556.966,
+        "newReach": 409.78,
+        "tilt": 5
+      },
+      {
+        "a": 120,
+        "e": 650,
+        "ex": -238.397,
+        "ez": 612.917,
+        "cx": 389.454,
+        "cz": 781.149,
+        "vx": 437.751,
+        "vz": 794.09,
+        "oldReach": 484.27,
+        "newReach": 402.225,
+        "tilt": 15
+      },
+      {
+        "a": 130,
+        "e": 650,
+        "ex": -341.208,
+        "ez": 562.208,
+        "cx": 247.893,
+        "cz": 836.91,
+        "vx": 293.208,
+        "vz": 858.04,
+        "oldReach": 437.054,
+        "newReach": 441.465,
+        "tilt": 25
+      },
+      {
+        "a": 140,
+        "e": 650,
+        "ex": -433.65,
+        "ez": 494.416,
+        "cx": 98.799,
+        "cz": 867.241,
+        "vx": 139.756,
+        "vz": 895.92,
+        "oldReach": 436.534,
+        "newReach": 525.134,
+        "tilt": 35
+      },
+      {
+        "a": 150,
+        "e": 650,
+        "ex": -512.917,
+        "ez": 411.603,
+        "cx": -53.297,
+        "cz": 871.222,
+        "vx": -17.942,
+        "vz": 906.577,
+        "oldReach": 489.042,
+        "newReach": 638.707,
+        "tilt": 45
+      },
+      {
+        "a": 160,
+        "e": 650,
+        "ex": -576.598,
+        "ez": 316.282,
+        "cx": -203.774,
+        "cz": 848.731,
+        "vx": -175.095,
+        "vz": 889.689,
+        "oldReach": 580.581,
+        "newReach": 767.56,
+        "tilt": 55
+      }
+    ],
+    "minScreenNormalDistance": 652.287
+  },
+  "tray": {
+    "old": {
+      "samples": 5551,
+      "collisionSamples": 1674,
+      "minGap": -30,
+      "at": [
+        100,
+        0
+      ]
+    },
+    "new": {
+      "samples": 5551,
+      "collisionSamples": 0,
+      "minGap": 36.772,
+      "at": [
+        100,
+        17
+      ]
+    },
+    "continuousNewXGap": 32.956
+  },
+  "elbow": {
+    "fullX": 191.511,
+    "fullZ": 160.697,
+    "workX": 81.588,
+    "workZ": 29.696
+  },
+  "mechanisms": {
+    "G": {
+      "A": [
+        -350,
+        -220
+      ],
+      "r": 250,
+      "floor": -300,
+      "samples": 601,
+      "L": [
+        326.46,
+        557.979
+      ],
+      "F": [
+        251.228,
+        932.959
+      ],
+      "minP": 171.55,
+      "stroke": 231.519,
+      "forceWithIllustrativeFactor": 1399.438,
+      "minFloorGap": 55,
+      "minUpperGap": null,
+      "LA10Stroke300Reserve": null
+    },
+    "E0": {
+      "A": [
+        550,
+        -80
+      ],
+      "r": -220,
+      "floor": -300,
+      "samples": 601,
+      "L": [
+        343.301,
+        529.728
+      ],
+      "F": [
+        196.635,
+        3222.523
+      ],
+      "minP": 72.373,
+      "stroke": 186.427,
+      "forceWithIllustrativeFactor": 4833.784,
+      "minFloorGap": 58.342,
+      "minUpperGap": 5.244,
+      "LA10Stroke300Reserve": null
+    },
+    "E1": {
+      "A": [
+        725,
+        -90
+      ],
+      "r": -305,
+      "floor": -350,
+      "samples": 601,
+      "L": [
+        438.627,
+        704.193
+      ],
+      "F": [
+        142.487,
+        2052.768
+      ],
+      "minP": 113.615,
+      "stroke": 265.566,
+      "forceWithIllustrativeFactor": 3079.152,
+      "minFloorGap": 24.634,
+      "minUpperGap": 20,
+      "LA10Stroke300Reserve": [
+        10.627,
+        23.807
+      ]
+    }
+  },
+  "stability": [
+    {
+      "occupied": false,
+      "y": 0,
+      "a": 100,
+      "x": 378.412,
+      "yy": 0,
+      "sideMoment": 164.808,
+      "rearMoment": 248.819
+    },
+    {
+      "occupied": false,
+      "y": 0,
+      "a": 130,
+      "x": 351.046,
+      "yy": 0,
+      "sideMoment": 164.808,
+      "rearMoment": 235.932
+    },
+    {
+      "occupied": false,
+      "y": 0,
+      "a": 160,
+      "x": 333.726,
+      "yy": 0,
+      "sideMoment": 164.808,
+      "rearMoment": 227.777
+    },
+    {
+      "occupied": false,
+      "y": 800,
+      "a": 100,
+      "x": 378.412,
+      "yy": 166.667,
+      "sideMoment": 86.328,
+      "rearMoment": 248.819
+    },
+    {
+      "occupied": false,
+      "y": 800,
+      "a": 130,
+      "x": 351.046,
+      "yy": 166.667,
+      "sideMoment": 86.328,
+      "rearMoment": 235.932
+    },
+    {
+      "occupied": false,
+      "y": 800,
+      "a": 160,
+      "x": 333.726,
+      "yy": 166.667,
+      "sideMoment": 86.328,
+      "rearMoment": 227.777
+    },
+    {
+      "occupied": true,
+      "y": 0,
+      "a": 100,
+      "x": 192.004,
+      "yy": 0,
+      "sideMoment": 576.828,
+      "rearMoment": 563.65
+    },
+    {
+      "occupied": true,
+      "y": 0,
+      "a": 130,
+      "x": 121.354,
+      "yy": 0,
+      "sideMoment": 576.828,
+      "rearMoment": 447.213
+    },
+    {
+      "occupied": true,
+      "y": 0,
+      "a": 160,
+      "x": 76.642,
+      "yy": 0,
+      "sideMoment": 576.828,
+      "rearMoment": 373.523
+    },
+    {
+      "occupied": true,
+      "y": 800,
+      "a": 100,
+      "x": 192.004,
+      "yy": 47.619,
+      "sideMoment": 498.348,
+      "rearMoment": 563.65
+    },
+    {
+      "occupied": true,
+      "y": 800,
+      "a": 130,
+      "x": 121.354,
+      "yy": 47.619,
+      "sideMoment": 498.348,
+      "rearMoment": 447.213
+    },
+    {
+      "occupied": true,
+      "y": 800,
+      "a": 160,
+      "x": 76.642,
+      "yy": 47.619,
+      "sideMoment": 498.348,
+      "rearMoment": 373.523
+    }
+  ],
+  "emptyParkExternalMoment": 150,
+  "screenAndArmMassExample": 10,
+  "monitorMomentAt900mm": 88.29,
+  "limitations": [
+    "No native CAD; no measured body; no real monitor arm geometry; no dynamics or fatigue.",
+    "Tray is a conservative rectangle, rear center pivot assumed; no arm joint, screen, joystick or body swept solid checks.",
+    "Stability uses hypothetical masses, contacts and parked monitor center, not new design dimensions.",
+    "E1 capsule radius 25 mm excludes motor housing and mounting clevis."
+  ]
+}

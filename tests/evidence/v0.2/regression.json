@@ -1,0 +1,39 @@
+{
+  "status": "PASS analytical regression assertions only",
+  "checks": [
+    [
+      "monitor center yaw",
+      true
+    ],
+    [
+      "old post collision",
+      true
+    ],
+    [
+      "new post clearance",
+      true
+    ],
+    [
+      "old motor rejects",
+      true
+    ],
+    [
+      "new motor proxy meets",
+      true
+    ],
+    [
+      "full elbow travel exceeds",
+      true
+    ],
+    [
+      "empty lateral tip case fails",
+      true
+    ]
+  ],
+  "counts": {
+    "reach": 1803,
+    "tray": 11102,
+    "mechanisms": 1803,
+    "stability": 12
+  }
+}
