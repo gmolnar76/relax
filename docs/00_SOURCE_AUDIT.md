@@ -1,0 +1,7 @@
+> RELAX v0.1 · kutatási tervezet, nem gyártási kiadás. Hiányzó adatok: UNKNOWN; nem helyettesíthetők feltételezésekkel.
+
+# 00. Forrásaudit és döntési hierarchia
+
+Elsőbbség: felhasználó által elfogadott mérés vagy natív CAD > kanonikus leirat > dokumentált korábbi tervezési adat > gyártói adatlap > külön jelölt számítási feltevés. Ellentmondás esetén blokkolni kell az érintett alkatrész kiadását. Állapotok: CONFIRMED (rögzített követelmény), LEGACY (régi, nem visszamért), PROPOSED (új javaslat), TEST_ONLY (szimulációs feltevés), UNKNOWN (hiányzik). UNKNOWN esetén a majdani rajzon piros figyelmeztetés, nem automatikus kitöltés.
+
+Visszakeresett dokumentumok: Relaxagy_karfa_egerpad_terv_v0.5(1).md (2026.09.21.); RELAX_fa_talca_rogzites_tervjavaslat.md (2026.10.18.); október 12-i FreeCAD MCP handoff (Beillesztett szöveg.txt). Az Oldalfal.SLDPRT, Relax_Oldalfal_Parametrikus.FCMacro és relax_talca_freecad_v04_deluxe.py korábbi előzményként azonosítható, de az eredeti binárisok és a v06 elfogadott FCStd fájl nem kerültek elő. A korábban látott gyári prototípus külön mozgó háttámlavázzal, acél forgószerkezettel, lamellás felülettel és műanyag/gumi befogókkal, alul elhelyezett motorral/orsóval rendelkezett a korábbi projektleírás szerint. Ez nem helyszíni mérés. A Relax-shop repository léte igazolt, nem a konstrukciós repo. A v0.5 400 mm-es és az októberi 600 mm-es tálca nem egyesíthető automatikusan.

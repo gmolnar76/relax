@@ -1,0 +1,7 @@
+> RELAX v0.1 · kutatási tervezet, nem gyártási kiadás. Hiányzó adatok: UNKNOWN; nem helyettesíthetők feltételezésekkel.
+
+# 03. RF-02 – Különálló háttámlaváz
+
+700 mm névleges hosszú önálló létrakeret, a fix vázzal azonos névleges szélességgel. Két hossztartó, felső és alsó keresztgerenda, saját lamellák és külön forgócsukló-csomópontok. A hossztartók anyagválasztása: első jelölt 18 mm nyír rétegelt lemez, helyi duplázással vagy tömör keményfa keretezéssel a csuklónál. A darabszám, keresztmetszet, lyuktávolságok és lamellafogadók mérete UNKNOWN. Középső merevítés csak akkor, ha a csavarodási ellenőrzés indokolja. A későbbi nyakpárna helyét a felső merevítő környezetében szabad interfészként fenntartani.
+
+Csatlakozás: két koaxiális acél forgócsukló vagy közös tengelyhez kapcsolódó két csapágyazott konzol. Villás, lehetőleg kettős nyírású csapbekötés, persely, tengelyirányú megtartás, kihúzás elleni biztosítás. Választható közös torziós összekötő a szimmetrikus terheléshez; a fa nem lehet önmagában kopó csapágyfelület. Háztartási ajtó- vagy kivetőpánt nem elfogadott háttámla-teherhordó vasalat. A mechanikai végállások a vázra vezessenek, ne az aktuátor löketvégére. A két keret találkozási vonala lekerekített, íves mozgáshézaggal készül; a hézag számítása a teljes döntési pályára szükséges, beleértve a későbbi kárpitot és az ujjbecsípődés elleni védőburkolatot. A csuklókon átmenő csavarkötés ellenlemezzel és helyi megerősítéssel vizsgálandó.

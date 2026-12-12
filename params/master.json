@@ -1,0 +1,91 @@
+{
+  "version": "0.1",
+  "status": "DRAFT",
+  "units": "mm",
+  "coordinate_system": {
+    "origin": "backrest pivot midpoint",
+    "x": "footward",
+    "y": "user left",
+    "z": "up"
+  },
+  "parameters": {
+    "F01": {
+      "value": 1400,
+      "status": "LEGACY"
+    },
+    "B01": {
+      "value": 700,
+      "status": "LEGACY"
+    },
+    "F02": {
+      "value": 18,
+      "status": "CONFIRMED"
+    },
+    "F03": {
+      "value": 10,
+      "unit": "count",
+      "status": "LEGACY"
+    },
+    "F04": {
+      "value": null,
+      "status": "UNKNOWN"
+    },
+    "F05": {
+      "value": null,
+      "status": "UNKNOWN",
+      "note": "A/B profiles"
+    },
+    "F06": {
+      "value": null,
+      "status": "UNKNOWN",
+      "note": "support coordinates"
+    },
+    "B02": {
+      "value": [
+        100,
+        160
+      ],
+      "unit": "degree",
+      "status": "TEST_ONLY"
+    },
+    "B03": {
+      "value": null,
+      "status": "UNKNOWN"
+    },
+    "B04": {
+      "value": null,
+      "status": "UNKNOWN"
+    },
+    "S01": {
+      "value": 120,
+      "unit": "kg",
+      "status": "TEST_ONLY"
+    },
+    "tray_v06_length": {
+      "value": 600,
+      "status": "LEGACY"
+    },
+    "tray_v06_thickness": {
+      "value": 18,
+      "status": "LEGACY"
+    },
+    "tray_guide_prototype": {
+      "value": [
+        200,
+        50,
+        18
+      ],
+      "status": "PROPOSED"
+    },
+    "tray_original_cad": {
+      "value": null,
+      "status": "UNKNOWN"
+    },
+    "monitor_bridge_geometry": {
+      "value": null,
+      "status": "UNKNOWN"
+    }
+  },
+  "release_gate": "BLOCKED",
+  "source": "docs/RELAX_FRAME_MASTER_v0.1.md"
+}
