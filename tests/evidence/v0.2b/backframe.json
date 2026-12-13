@@ -1,0 +1,86 @@
+{
+  "inputs": {
+    "P": 985,
+    "L": 650,
+    "E": 6000,
+    "rho": 6.8e-7,
+    "loadKg": 80,
+    "angle": [
+      100,
+      160
+    ],
+    "step": 0.1
+  },
+  "profiles": [
+    {
+      "name": "A",
+      "A": 1620,
+      "I": 1093500,
+      "stress": 6.586934156378601,
+      "deflection": 0.8589443460092465,
+      "kg": 0.7160399999999999
+    },
+    {
+      "name": "B",
+      "A": 3240,
+      "I": 2187000,
+      "stress": 3.2934670781893005,
+      "deflection": 0.42947217300462326,
+      "kg": 1.4320799999999998
+    },
+    {
+      "name": "C",
+      "A": 5184,
+      "I": 4758912,
+      "stress": 1.513541855785524,
+      "deflection": 0.19736772656462467,
+      "kg": 2.291328
+    }
+  ],
+  "rear": [
+    {
+      "x": -150,
+      "min": 289.13475394360626,
+      "edge": -82.70947690774734,
+      "edgeAfter150Nm": -232.70947690774733
+    },
+    {
+      "x": -250,
+      "min": 404.8927539436063,
+      "edge": 33.04852309225266,
+      "edgeAfter150Nm": -116.95147690774735
+    },
+    {
+      "x": -350,
+      "min": 520.6507539436063,
+      "edge": 148.80652309225266,
+      "edgeAfter150Nm": -1.193476907747339
+    },
+    {
+      "x": -450,
+      "min": 636.4087539436063,
+      "edge": 264.56452309225267,
+      "edgeAfter150Nm": 114.56452309225267
+    }
+  ],
+  "roll": [
+    {
+      "kg": 50,
+      "offset": 300,
+      "factor": 1.5,
+      "M": 220.725
+    },
+    {
+      "kg": 80,
+      "offset": 300,
+      "factor": 1.5,
+      "M": 353.16
+    }
+  ],
+  "counts": {
+    "beam": 3,
+    "rear": 4808,
+    "roll": 2
+  },
+  "limitations": "Idealized simply supported crossbeam, perfect composite box, no joint compliance or actual frame twist. Rear supports hypothetical, no mass change. 150 Nm disturbance illustrative."
+}
