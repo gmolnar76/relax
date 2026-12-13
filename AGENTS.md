@@ -8,3 +8,6 @@
 - Ellenőrizd a teherutakat, kombinált mozgáspályákat, becsípődést, stabilitást és ergonómiát. PASS csak visszaellenőrizhető bizonyítékkal.
 - Master, származtatott dokumentumok és paraméterjegyzék változásait együtt vezesd át.
 - Gyártási kiadás csak szakmai ellenőrzés és fizikai próba után.
+
+## Kötelező képalkotási belépési pont
+- Minden RELAX faváz-látványterv előtt olvasd el a [képalkotási mastert](docs/20_RENDER_CONSTRUCTION_MASTER_v0.2f.md) és a [gépi profilt](params/render_master_v0.2f.json). A korábbi generált képek nem forrásgeometriák. A hiányos geometriájú render csak kért koncepció, nem műszaki bizonyíték. Egy képsorban egyetlen azonos konstrukció, kiválasztott mechanikai változat és invariáns fix váz. Képellenőrzés kötelező, hibás eredmény nem elfogadható. A v0.1 történeti master változatlan.

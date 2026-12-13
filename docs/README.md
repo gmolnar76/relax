@@ -19,3 +19,13 @@
 - [FreeCAD MCP előzmény-audit](11_FREECAD_MCP_AUDIT_2026-12-12.md)
 - [v0.2 kritikai koncepcióaudit és javítási javaslat](12_CONCEPT_CRITICAL_AUDIT_v0.2.md)
 - [v0.2 számítási bizonyítékok](../tests/evidence/v0.2/summary.json)
+
+## Aktuális faváz-képalkotási belépési pont
+- [v0.2f konstrukciós és képalkotási master](20_RENDER_CONSTRUCTION_MASTER_v0.2f.md)
+- [Gépi képalkotási profil](../params/render_master_v0.2f.json)
+- [v0.2a kanonikus elvek](14_WOOD_FRAME_CANONICAL_v0.2a.md)
+- [v0.2a 80 kg-os vizsgálat](15_FRAME_LOAD_SCREENING_v0.2a.md)
+- [v0.2b merev háttámla](16_BACKREST_RIGID_FRAME_v0.2b.md)
+- [v0.2c MKBN integráció](17_MKBN_INTEGRATION_v0.2c.md)
+- [v0.2d alsó bekötés](18_MKBN_LOWER_MOUNT_REVIEW_v0.2d.md)
+- [v0.2e belső bekötés](19_MKBN_INWARD_MOUNT_SCREENING_v0.2e.md)

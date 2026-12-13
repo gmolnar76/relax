@@ -1,0 +1,161 @@
+{
+  "version": "0.2f",
+  "purpose": "render construction master",
+  "source_commit": "ea7bed2b477d216691fb1eda67259a3918579e38",
+  "release_gate": "BLOCKED",
+  "units": "mm",
+  "coordinate_system": {
+    "origin": "pivot midpoint",
+    "x": "footward",
+    "y": "user left",
+    "z": "up"
+  },
+  "confirmed": {
+    "fixed_frame": true,
+    "fixed_contour_invariant": true,
+    "moving_backrest_rigid_closed_frame": true,
+    "plywood_thickness_mm": 18,
+    "lightened_sidewalls": true,
+    "coaxial_side_pivots": 2,
+    "gas_spring_count": 1,
+    "gas_spring_y_mm": 0,
+    "gas_spring_lockable": true,
+    "gas_spring_connects": [
+      "fixed_load_bearing_crossmember",
+      "moving_load_bearing_crossmember"
+    ],
+    "flexible_transverse_wood_slats": true,
+    "manual_release_returns_locked": true,
+    "design_user_kg": 80
+  },
+  "legacy": {
+    "fixed_length_mm": 1400,
+    "backrest_length_mm": 700,
+    "fixed_slat_count": 10
+  },
+  "proposed": {
+    "plywood_species": "birch",
+    "backrest_local_reinforcement_mm": [
+      18,
+      18
+    ],
+    "rear_support": "low fixed rear extension",
+    "actuator_family": "Moliton MKBN",
+    "rod_down": true,
+    "rod_diameter_mm": 10,
+    "cylinder_diameter_mm": 28,
+    "release_head": "8H candidate",
+    "release": "Bowden lever or button"
+  },
+  "test_only": {
+    "theta_deg": [
+      100,
+      160
+    ],
+    "render_theta_deg": [
+      100,
+      130,
+      160
+    ],
+    "upper_local_mm": [
+      325,
+      0,
+      40
+    ],
+    "upper_transform": "[325*cos(theta)-40*sin(theta),0,325*sin(theta)+40*cos(theta)]",
+    "variants": [
+      {
+        "id": "D1",
+        "lower_mm": [
+          -65,
+          0,
+          -300
+        ],
+        "F1_N": 525,
+        "stroke_mm": 190
+      },
+      {
+        "id": "E1",
+        "lower_mm": [
+          -25,
+          0,
+          -300
+        ],
+        "F1_N": 575,
+        "stroke_mm": 205
+      },
+      {
+        "id": "E2",
+        "lower_mm": [
+          0,
+          0,
+          -300
+        ],
+        "F1_N": 625,
+        "stroke_mm": 210
+      }
+    ],
+    "default_illustration_variant": "D1",
+    "end_fitting_allowance_mm": 60,
+    "min_travel_reserve_mm": 10
+  },
+  "unknown": {
+    "width_mm": null,
+    "original_ab_profile": null,
+    "cutout_geometry": null,
+    "slat_layout": null,
+    "actual_support_coordinates": null,
+    "pivot_hardware": null,
+    "corner_joints": null,
+    "crossmember_geometry": null,
+    "actual_gas_spring_dimensions": null,
+    "release_routing": null,
+    "approved_geometry_variant": null,
+    "native_cad_hash": null
+  },
+  "render": {
+    "mode_without_approved_geometry": "concept_only_on_request",
+    "required_label": "KONCEPCIÓ / TEST_ONLY",
+    "technical_drawing_requires_approval": true,
+    "unknown_technical_drawing_color": "red",
+    "views": [
+      "front_three_quarter",
+      "rear_three_quarter",
+      "side_100",
+      "side_130",
+      "side_160",
+      "top",
+      "bottom_lower_mount",
+      "backrest_crossmember_detail"
+    ],
+    "same_assembly_all_views": true,
+    "prohibited": [
+      "fixed rear rising arch",
+      "extra gas spring",
+      "side mounted actuator",
+      "actuator on flexible slat",
+      "changing fixed frame",
+      "motor",
+      "monitor",
+      "armrest",
+      "upholstery",
+      "steering mount",
+      "plastic shell",
+      "invented certification"
+    ],
+    "checks": [
+      "fixed_shape_invariant",
+      "separate_rigid_backrest",
+      "two_coaxial_pivots",
+      "one_center_spring",
+      "both_load_bearing_attachments",
+      "coaxial_cylinder_rod",
+      "transverse_flexible_slats",
+      "clear_sweep_requires_actual_geometry",
+      "floor_contact",
+      "plywood_edges",
+      "no_extra_parts"
+    ],
+    "evidence_rule": "UNKNOWN if not visible or independently established; no inferred engineering PASS"
+  }
+}
