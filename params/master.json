@@ -87,5 +87,437 @@
     }
   },
   "release_gate": "BLOCKED",
-  "source": "docs/RELAX_FRAME_MASTER_v0.1.md"
+  "source": "docs/RELAX_FRAME_MASTER_v0.1.md",
+  "armrest_integrated_v03": {
+    "status": "TEST_ONLY",
+    "release_gate": "BLOCKED",
+    "specification": "docs/22_ARMREST_MECHANISM_v0.6.md",
+    "units": "mm",
+    "local_coordinates": {
+      "x": "footward",
+      "y": "outward from bed",
+      "z": "up",
+      "origin": "lowered tray underside; cheek seam Y=0",
+      "global_transform": null
+    },
+    "parameters": {
+      "fixed_bed_sidewall": {
+        "value": 30,
+        "status": "CONFIRMED",
+        "unit": "mm",
+        "source": "docs/21_ARMREST_MECHANISM_v0.5.md"
+      },
+      "tray_length": {
+        "value": 500,
+        "status": "CONFIRMED",
+        "unit": "mm",
+        "source": "RELAX_CANONICAL_v0.8_2026-10-22.md"
+      },
+      "tray_thickness": {
+        "value": 18,
+        "status": "CONFIRMED",
+        "unit": "mm",
+        "source": "RELAX_CANONICAL_v0.8_2026-10-22.md"
+      },
+      "tray_width": {
+        "value": 220,
+        "status": "LEGACY",
+        "unit": "mm",
+        "source": "docs/21_ARMREST_MECHANISM_v0.5.md"
+      },
+      "tray_master_contour": {
+        "value": null,
+        "status": "UNKNOWN",
+        "unit": "geometry",
+        "source": "RELAX_CANONICAL_v0.8_2026-10-22.md",
+        "note": "Retain physical master and actual CAD. 530 mm v0.2 mesh is not canonical."
+      },
+      "cheek_count": {
+        "value": 2,
+        "status": "CONFIRMED",
+        "unit": "count",
+        "source": "2026-12-29 user decision"
+      },
+      "cheek_thickness": {
+        "value": 18,
+        "status": "CONFIRMED",
+        "unit": "mm",
+        "source": "2026-12-29 user decision"
+      },
+      "nominal_housing_thickness": {
+        "value": 36,
+        "status": "CONFIRMED",
+        "unit": "mm",
+        "source": "2026-12-29 user decision"
+      },
+      "fixed_middle_layer": {
+        "value": 0,
+        "status": "CONFIRMED",
+        "unit": "count",
+        "source": "2026-12-29 user decision"
+      },
+      "guide_count": {
+        "value": 2,
+        "status": "CONFIRMED",
+        "unit": "count",
+        "source": "2026-12-29 user decision"
+      },
+      "guide_width": {
+        "value": 50,
+        "status": "TEST_ONLY",
+        "unit": "mm",
+        "source": "RELAX_karfa_integralt_v0.2.html"
+      },
+      "guide_thickness": {
+        "value": 12,
+        "status": "PROPOSED",
+        "unit": "mm",
+        "source": "2026-12-29 user decision"
+      },
+      "guide_length": {
+        "value": 238,
+        "status": "TEST_ONLY",
+        "unit": "mm",
+        "source": "RELAX_karfa_integralt_v0.2.html"
+      },
+      "guide_x_positions": {
+        "value": [
+          125,
+          325
+        ],
+        "status": "TEST_ONLY",
+        "unit": "mm",
+        "source": "RELAX_karfa_integralt_v0.2.html"
+      },
+      "guide_pocket_width": {
+        "value": 51,
+        "status": "TEST_ONLY",
+        "unit": "mm",
+        "source": "RELAX_karfa_integralt_v0.2.html"
+      },
+      "guide_half_pocket_depth": {
+        "value": 6.5,
+        "status": "TEST_ONLY",
+        "unit": "mm",
+        "source": "RELAX_karfa_integralt_v0.2.html"
+      },
+      "guide_engagement_at_max_lift": {
+        "value": 122,
+        "status": "TEST_ONLY",
+        "unit": "mm",
+        "source": "RELAX_karfa_integralt_v0.2.html"
+      },
+      "crosshead_dimensions": {
+        "value": [
+          306,
+          24,
+          18
+        ],
+        "status": "TEST_ONLY",
+        "unit": "mm",
+        "source": "RELAX_karfa_integralt_v0.2.html"
+      },
+      "crosshead_pocket_total_width": {
+        "value": 25,
+        "status": "TEST_ONLY",
+        "unit": "mm",
+        "source": "RELAX_karfa_integralt_v0.2.html"
+      },
+      "crosshead_pocket_depth": {
+        "value": 18,
+        "status": "TEST_ONLY",
+        "unit": "mm",
+        "source": "RELAX_karfa_integralt_v0.2.html"
+      },
+      "gas_count": {
+        "value": 1,
+        "status": "CONFIRMED",
+        "unit": "count",
+        "source": "2026-12-29 user decision"
+      },
+      "lift_travel": {
+        "value": 100,
+        "status": "CONFIRMED",
+        "unit": "mm",
+        "source": "2026-12-29 user decision"
+      },
+      "longitudinal_travel": {
+        "value": 100,
+        "status": "CONFIRMED",
+        "unit": "mm",
+        "source": "2026-12-29 user decision"
+      },
+      "side_opening": {
+        "value": [
+          0,
+          90
+        ],
+        "status": "CONFIRMED",
+        "unit": "degree",
+        "source": "2026-12-29 user decision"
+      },
+      "gas_model": {
+        "value": "Bansbach P1 8/22",
+        "status": "PROPOSED",
+        "unit": "model",
+        "source": "RELAX_karfa_integralt_v0.2.html"
+      },
+      "gas_stroke": {
+        "value": 100,
+        "status": "CONFIRMED",
+        "unit": "mm",
+        "source": "2026-12-29 user decision"
+      },
+      "gas_F1": {
+        "value": 40,
+        "status": "PROPOSED",
+        "unit": "N",
+        "source": "RELAX_karfa_integralt_v0.2.html"
+      },
+      "gas_progression": {
+        "value": 100,
+        "status": "PROPOSED",
+        "unit": "%",
+        "source": "RELAX_karfa_integralt_v0.2.html"
+      },
+      "gas_EL2_extended_min": {
+        "value": 321,
+        "status": "TEST_ONLY",
+        "unit": "mm",
+        "source": "Bansbach 2022 P1 100% reference"
+      },
+      "gas_EL2_compressed_min": {
+        "value": 221,
+        "status": "TEST_ONLY",
+        "unit": "mm",
+        "source": "Bansbach 2022 P1 100% reference"
+      },
+      "gas_mount_centers": {
+        "value": null,
+        "status": "UNKNOWN",
+        "unit": "mm",
+        "source": "RELAX_karfa_integralt_v0.2.html",
+        "note": "v0.2 estimates 274–374; supplier assembly drawing required"
+      },
+      "gas_cylinder_pocket_diameter": {
+        "value": 23,
+        "status": "TEST_ONLY",
+        "unit": "mm",
+        "source": "RELAX_karfa_integralt_v0.2.html"
+      },
+      "gas_cylinder_actual_length": {
+        "value": null,
+        "status": "UNKNOWN",
+        "unit": "mm",
+        "source": "RELAX_karfa_integralt_v0.2.html"
+      },
+      "gas_rod_thread": {
+        "value": "W0 M8x1x16",
+        "status": "PROPOSED",
+        "unit": "type",
+        "source": "RELAX_karfa_integralt_v0.2.html"
+      },
+      "gas_fixed_release_head": {
+        "value": "20AK08M8x1",
+        "status": "PROPOSED",
+        "unit": "type",
+        "source": "RELAX_karfa_integralt_v0.2.html"
+      },
+      "gas_upper_eye": {
+        "value": "A1",
+        "status": "PROPOSED",
+        "unit": "type",
+        "source": "RELAX_karfa_integralt_v0.2.html"
+      },
+      "release_lever": {
+        "value": "20FT2 + 20BZ0500TAAKP",
+        "status": "PROPOSED",
+        "unit": "type",
+        "source": "RELAX_karfa_integralt_v0.2.html"
+      },
+      "release_button": {
+        "value": "20BZ0500MDAAKP",
+        "status": "PROPOSED",
+        "unit": "type",
+        "source": "RELAX_karfa_integralt_v0.2.html"
+      },
+      "bowden_min_radius_reference": {
+        "value": 40,
+        "status": "TEST_ONLY",
+        "unit": "mm",
+        "source": "RELAX_karfa_integralt_v0.2.html"
+      },
+      "bowden_length_reference": {
+        "value": 500,
+        "status": "PROPOSED",
+        "unit": "mm",
+        "source": "RELAX_karfa_integralt_v0.2.html"
+      },
+      "adapter_location": {
+        "value": "bed-facing outer surface of inner cheek; directly milled horizontal groove",
+        "status": "CONFIRMED",
+        "unit": "description",
+        "source": "2026-12-29 user decision"
+      },
+      "adapter_thickness": {
+        "value": 3,
+        "status": "PROPOSED",
+        "unit": "mm",
+        "source": "2026-12-29 user decision"
+      },
+      "adapter_material": {
+        "value": "S235",
+        "status": "PROPOSED",
+        "unit": "material",
+        "source": "RELAX_karfa_integralt_v0.2.html"
+      },
+      "adapter_tongue_height": {
+        "value": 50,
+        "status": "TEST_ONLY",
+        "unit": "mm",
+        "source": "RELAX_karfa_integralt_v0.2.html"
+      },
+      "adapter_tongue_length": {
+        "value": 305,
+        "status": "TEST_ONLY",
+        "unit": "mm",
+        "source": "RELAX_karfa_integralt_v0.2.html"
+      },
+      "adapter_slot_dimensions": {
+        "value": [
+          9,
+          109
+        ],
+        "status": "TEST_ONLY",
+        "unit": "mm",
+        "source": "RELAX_karfa_integralt_v0.2.html"
+      },
+      "adapter_groove_depth": {
+        "value": 3.2,
+        "status": "PROPOSED",
+        "unit": "mm",
+        "source": "2026-12-29 user decision"
+      },
+      "adapter_groove_height": {
+        "value": 50.5,
+        "status": "PROPOSED",
+        "unit": "mm",
+        "source": "2026-12-29 user decision"
+      },
+      "adapter_z": {
+        "value": null,
+        "status": "UNKNOWN",
+        "unit": "mm",
+        "source": "2026-12-29 user decision",
+        "note": "10 mm target reference ambiguous; no final Z"
+      },
+      "adapter_gas_head_target_gap": {
+        "value": 10,
+        "status": "PROPOSED",
+        "unit": "mm",
+        "source": "2026-12-29 user decision"
+      },
+      "adapter_offset": {
+        "value": null,
+        "status": "UNKNOWN",
+        "unit": "mm",
+        "source": "2026-12-29 user decision"
+      },
+      "clamp_thread": {
+        "value": "M8",
+        "status": "PROPOSED",
+        "unit": "type",
+        "source": "2026-12-29 user decision"
+      },
+      "hinge_count": {
+        "value": 1,
+        "status": "CONFIRMED",
+        "unit": "count",
+        "source": "2026-12-29 user decision"
+      },
+      "hinge_candidate": {
+        "value": "Häfele 926.98.000; single-hinge load not verified",
+        "status": "PROPOSED",
+        "unit": "model",
+        "source": "RELAX_karfa_integralt_v0.2.html"
+      },
+      "hinge_axis_and_holes": {
+        "value": null,
+        "status": "UNKNOWN",
+        "unit": "coordinates",
+        "source": "2026-12-29 user decision"
+      },
+      "housing_outline": {
+        "value": null,
+        "status": "UNKNOWN",
+        "unit": "geometry",
+        "source": "2026-12-29 user decision",
+        "note": "long, streamlined, no gratuitous downward bulge"
+      },
+      "housing_length_study": {
+        "value": [
+          470,
+          510
+        ],
+        "status": "TEST_ONLY",
+        "unit": "mm",
+        "source": "2026-12-29 user decision"
+      },
+      "housing_height_study": {
+        "value": [
+          315,
+          335
+        ],
+        "status": "TEST_ONLY",
+        "unit": "mm",
+        "source": "2026-12-29 user decision"
+      },
+      "edge_radius_study": {
+        "value": [
+          4,
+          6
+        ],
+        "status": "PROPOSED",
+        "unit": "mm",
+        "source": "2026-12-29 user decision"
+      },
+      "all_drill_coordinates": {
+        "value": null,
+        "status": "UNKNOWN",
+        "unit": "coordinates",
+        "source": "2026-12-29 user decision"
+      },
+      "mechanical_endstops": {
+        "value": null,
+        "status": "UNKNOWN",
+        "unit": "geometry",
+        "source": "2026-12-29 user decision"
+      },
+      "closed_support_retention": {
+        "value": null,
+        "status": "UNKNOWN",
+        "unit": "geometry",
+        "source": "2026-12-29 user decision"
+      },
+      "minimum_remaining_wood_approved": {
+        "value": null,
+        "status": "UNKNOWN",
+        "unit": "mm",
+        "source": "2026-12-29 user decision"
+      },
+      "load_capacity": {
+        "value": null,
+        "status": "UNKNOWN",
+        "unit": "N",
+        "source": "2026-12-29 user decision"
+      }
+    },
+    "validation": {
+      "G0": "PENDING_USER_APPROVAL",
+      "G1": "BLOCKED_MISSING_MANUFACTURER_DIMENSIONS",
+      "G2": "NOT_STARTED",
+      "G3": "NOT_STARTED",
+      "G4": "BLOCKED"
+    }
+  }
 }
