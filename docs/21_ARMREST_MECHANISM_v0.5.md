@@ -1,4 +1,7 @@
 # RELAX D1 – alapváz és karfa mechanika v0.5
+
+> **2026-12-29 – AKTÍV KARFAÁG:** az integrált kétfalú, dupla vezetőszáras, blokkolható rugós, egypántos v0.3 modell követelményeit a [v0.6 mérnöki kánon](22_ARMREST_MECHANISM_v0.6.md) és a `params/master.json` `armrest_integrated_v03` szakasza kezeli. Az alábbi karfamechanikai rész történeti (LEGACY); az alapváz adatai változatlanok. G0 felhasználói jóváhagyásra vár; gyártás BLOCKED.
+
 Állapot: követelmények + TEST_ONLY konstrukciós jelöltek; nem gyártási engedély. A 30 mm fix oldalfal felülírja a korábbi 18 mm fix oldalfal előírást; a háttámla és egyéb elemek vastagsága külön kezelendő.
 ## Alapadatok
 Fix hossz 1400, háttámla 700, belső szélesség 600, külső 660, vázmagasság 370 mm. Tálca 500×220×18, széles vége térd felé. Két tükrözött, önálló karfa. Központi blokkolható háttámla-gázrugó. Gamer modulok később.
