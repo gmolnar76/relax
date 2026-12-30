@@ -11,3 +11,8 @@
 
 ## Kötelező képalkotási belépési pont
 - Minden RELAX faváz-látványterv előtt olvasd el a [képalkotási mastert](docs/20_RENDER_CONSTRUCTION_MASTER_v0.2f.md) és a [gépi profilt](params/render_master_v0.2f.json). A korábbi generált képek nem forrásgeometriák. A hiányos geometriájú render csak kért koncepció, nem műszaki bizonyíték. Egy képsorban egyetlen azonos konstrukció, kiválasztott mechanikai változat és invariáns fix váz. Képellenőrzés kötelező, hibás eredmény nem elfogadható. A v0.1 történeti master változatlan.
+
+## Kötelező karfa CAD belépési pont
+- Karfa vagy tálca módosítása előtt: [aktív v0.7 CAD és DOT kánon](docs/23_ARMREST_CAD_CANON_v0.7.md), [örökölt v0.6 mechanika](docs/22_ARMREST_MECHANISM_v0.6.md) és [paraméterjegyzék](params/master.json). VERIFIED_SOURCE csak igazolt forrásgeometria; nem gyártási vagy teherbírási minősítés.
+- Eredeti natív CAD és teljes spline export privát forrás, SHA-256 szerint ellenőrizd. Ne publikáld a nyers állományokat és privát azonosítókat. Nincs 2D fotó/mesh alapú újrarajzolás; a CAD és szerelési tengelyek transzformációja ellenőrzendő.
+- A meglévő DOT felhőgép használata, egyetlen FreeCAD master, a származtatott HTML/STEP/STL nem master. A DOT által jelentett eszközpróba nem RELAX validáció. G0–G4 kapuk, tényleges teszt és bizonyíték kötelező.
