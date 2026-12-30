@@ -36,3 +36,6 @@
 - [Gépi paraméterjegyzék és CAD kapuk](../params/master.json)
 
 A v0.7 a v0.6 kiegészítése; eltérő régi CAD és csavarméretek esetén a v0.7 konfliktusjegyzéke irányadó. Gyártás BLOCKED.
+
+## Vasalatok és lakatosipari előkészítés
+- [Aktív vasalat-előkészítés v0.8](24_HARDWARE_PREPARATION_v0.8.md): háromfuratos karfapánt, 3 mm L-adapter, fa–fém kormányvezető, laptop/monitor és háttámla konzolok. Gyártás BLOCKED; v0.7 öröklődik.
