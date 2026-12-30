@@ -367,9 +367,9 @@
       },
       "adapter_thickness": {
         "value": 3,
-        "status": "PROPOSED",
+        "status": "CONFIRMED",
         "unit": "mm",
-        "source": "2026-12-29 user decision"
+        "source": "docs/24_HARDWARE_PREPARATION_v0.8.md"
       },
       "adapter_material": {
         "value": "S235",
@@ -445,7 +445,8 @@
         "value": "Häfele 926.98.000; single-hinge load not verified",
         "status": "PROPOSED",
         "unit": "model",
-        "source": "RELAX_karfa_integralt_v0.2.html"
+        "source": "RELAX_karfa_integralt_v0.2.html",
+        "note": "DHB 1212 926.98.000 first candidate; 3 holes per leaf required; single-hinge cantilever suitability not verified."
       },
       "hinge_axis_and_holes": {
         "value": null,
@@ -516,6 +517,12 @@
         "status": "UNKNOWN",
         "unit": "N",
         "source": "2026-12-29 user decision"
+      },
+      "hinge_holes_per_leaf": {
+        "value": 3,
+        "status": "CONFIRMED",
+        "unit": "count",
+        "source": "docs/24_HARDWARE_PREPARATION_v0.8.md"
       }
     },
     "validation": {
@@ -697,5 +704,140 @@
       "G3": "NOT_STARTED",
       "G4": "BLOCKED"
     }
+  },
+  "hardware_preparation_v08": {
+    "specification": "docs/24_HARDWARE_PREPARATION_v0.8.md",
+    "status": "DESIGN_PREPARATION",
+    "release_gate": "BLOCKED",
+    "decisions": {
+      "armrest_adapter_mm": 3,
+      "armrest_hinge_holes_per_leaf": 3,
+      "armrest_hinges_per_side": 1,
+      "armrest_longitudinal_travel_mm": 100,
+      "steering_guide": "B: wooden captive guide with local replaceable metal load-bearing inserts",
+      "steering_pivot": "cross pin with positive anti-lift lock",
+      "steering_upper_support": "releasable clamp in solid knee-zone structure",
+      "steering_gas_spring": false,
+      "steering_rollers": false,
+      "edge_finish": "deburr, blunt exposed edges, rounded external corners"
+    },
+    "components": [
+      {
+        "id": "HW01",
+        "qty": 2,
+        "description": "armrest L adapter",
+        "thickness_mm": 3,
+        "material": "S235 proposed",
+        "status": "G1B_BLOCKED"
+      },
+      {
+        "id": "HW02",
+        "qty": 1,
+        "description": "laptop L bracket",
+        "status": "G1B_BLOCKED"
+      },
+      {
+        "id": "HW03",
+        "qty": 1,
+        "description": "monitor L bracket",
+        "status": "G1B_BLOCKED"
+      },
+      {
+        "id": "HW04",
+        "qty": 1,
+        "unit": "set",
+        "description": "steering cross pin and local reinforcements",
+        "status": "G1B_BLOCKED"
+      },
+      {
+        "id": "HW05",
+        "qty": 1,
+        "description": "steering upper releasable clamp",
+        "status": "G1B_BLOCKED"
+      },
+      {
+        "id": "HW06",
+        "qty": 2,
+        "description": "backrest gas spring end brackets",
+        "status": "G1B_BLOCKED"
+      },
+      {
+        "id": "HW07",
+        "qty": 2,
+        "description": "backrest coaxial pivots",
+        "status": "G1B_BLOCKED"
+      },
+      {
+        "id": "HW08",
+        "qty": null,
+        "description": "load spreaders, endstops, retainers",
+        "status": "UNKNOWN"
+      },
+      {
+        "id": "HW09",
+        "qty": 1,
+        "unit": "set",
+        "description": "pedal flap pivot and securing",
+        "status": "G1B_BLOCKED"
+      }
+    ],
+    "steering_parameters": {
+      "pin_engagement_each_side_mm": {
+        "value": 10,
+        "status": "PROPOSED"
+      },
+      "pin_diameter_mm": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "tube_od_mm": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "tube_wall_mm": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "rail_length_mm": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "work_and_storage_positions": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "lift_to_release_mm": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "upper_clamp_position": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "max_motor_torque_nm": {
+        "value": null,
+        "status": "UNKNOWN"
+      },
+      "pedal_envelope": {
+        "value": null,
+        "status": "UNKNOWN"
+      }
+    },
+    "work_packages": [
+      "ARM-HW-01",
+      "ARM-HW-02",
+      "SIM-HW-01",
+      "MEDIA-HW-01",
+      "BACK-HW-01"
+    ],
+    "outputs": [
+      "FCStd",
+      "STEP",
+      "DXF verified flat pattern",
+      "dimensioned drawing",
+      "BOM",
+      "test record"
+    ],
+    "execution": "NOT_STARTED"
   }
 }
