@@ -78,8 +78,11 @@
       "status": "PROPOSED"
     },
     "tray_original_cad": {
-      "value": null,
-      "status": "UNKNOWN"
+      "value": "RELAX – ketto sima 2D mesterkontúr.FCStd",
+      "status": "VERIFIED_SOURCE",
+      "unit": "file",
+      "source": "docs/23_ARMREST_CAD_CANON_v0.7.md",
+      "note": "Private source; immutable SHA-256 recorded in tray_cad_reference_v1."
     },
     "monitor_bridge_geometry": {
       "value": null,
@@ -91,7 +94,7 @@
   "armrest_integrated_v03": {
     "status": "TEST_ONLY",
     "release_gate": "BLOCKED",
-    "specification": "docs/22_ARMREST_MECHANISM_v0.6.md",
+    "specification": "docs/23_ARMREST_CAD_CANON_v0.7.md",
     "units": "mm",
     "local_coordinates": {
       "x": "footward",
@@ -111,7 +114,7 @@
         "value": 500,
         "status": "CONFIRMED",
         "unit": "mm",
-        "source": "RELAX_CANONICAL_v0.8_2026-10-22.md"
+        "source": "docs/23_ARMREST_CAD_CANON_v0.7.md"
       },
       "tray_thickness": {
         "value": 18,
@@ -121,16 +124,17 @@
       },
       "tray_width": {
         "value": 220,
-        "status": "LEGACY",
+        "status": "VERIFIED_SOURCE",
         "unit": "mm",
-        "source": "docs/21_ARMREST_MECHANISM_v0.5.md"
+        "source": "docs/23_ARMREST_CAD_CANON_v0.7.md",
+        "note": "Approximate sampled width; no manufacturing tolerance."
       },
       "tray_master_contour": {
-        "value": null,
-        "status": "UNKNOWN",
+        "value": "Tray_Outer_Master",
+        "status": "VERIFIED_SOURCE",
         "unit": "geometry",
-        "source": "RELAX_CANONICAL_v0.8_2026-10-22.md",
-        "note": "Retain physical master and actual CAD. 530 mm v0.2 mesh is not canonical."
+        "source": "docs/23_ARMREST_CAD_CANON_v0.7.md",
+        "note": "Use immutable native sketch; do not reconstruct from mesh."
       },
       "cheek_count": {
         "value": 2,
@@ -187,7 +191,8 @@
         ],
         "status": "TEST_ONLY",
         "unit": "mm",
-        "source": "RELAX_karfa_integralt_v0.2.html"
+        "source": "RELAX_karfa_integralt_v0.2.html",
+        "note": "Existing trial values are not in source CAD local coordinates; transform and crosshead must be redetermined."
       },
       "guide_pocket_width": {
         "value": 51,
@@ -266,7 +271,8 @@
         "value": 100,
         "status": "CONFIRMED",
         "unit": "mm",
-        "source": "2026-12-29 user decision"
+        "source": "2026-12-29 user decision",
+        "note": "Nominal candidate; full 100 mm usable lift requires independent endstop margin and manufacturer verification."
       },
       "gas_F1": {
         "value": 40,
@@ -513,8 +519,180 @@
       }
     },
     "validation": {
-      "G0": "PENDING_USER_APPROVAL",
-      "G1": "BLOCKED_MISSING_MANUFACTURER_DIMENSIONS",
+      "G0": "CANON_UPDATED_MODEL_DECISIONS_PENDING",
+      "G1": "BLOCKED_MISSING_MANUFACTURER_DIMENSIONS_AND_INTERFACES",
+      "G2": "NOT_STARTED",
+      "G3": "NOT_STARTED",
+      "G4": "BLOCKED",
+      "G1A": "VERIFIED_SOURCE",
+      "G1B": "BLOCKED"
+    },
+    "inherited_specification": "docs/22_ARMREST_MECHANISM_v0.6.md"
+  },
+  "tray_cad_reference_v1": {
+    "status": "VERIFIED_SOURCE",
+    "release_gate": "BLOCKED",
+    "specification": "docs/23_ARMREST_CAD_CANON_v0.7.md",
+    "source_filename": "RELAX – ketto sima 2D mesterkontúr.FCStd",
+    "source_sha256": "2e6633e549e1f87b0ef882b73f151b322e80791358ddf4dc2d6eba856a85ea02",
+    "private_snapshot_filename": "RELAX_talca_mestergeometria_v1.0.json",
+    "source_units": "mm",
+    "objects": 8,
+    "bspline_count": 12,
+    "reconstruction_sample_count_per_curve": 1001,
+    "reconstruction_sample_max_error_mm": 0,
+    "parameters": {
+      "cad_symmetry_y": {
+        "value": 3.9905432801421057,
+        "status": "VERIFIED_SOURCE",
+        "unit": "mm",
+        "source": "docs/23_ARMREST_CAD_CANON_v0.7.md"
+      },
+      "tray_outer": {
+        "value": "Tray_Outer_Master",
+        "status": "VERIFIED_SOURCE",
+        "unit": "sketch",
+        "source": "docs/23_ARMREST_CAD_CANON_v0.7.md"
+      },
+      "mousepad_dimensions": {
+        "value": [
+          300,
+          200
+        ],
+        "status": "VERIFIED_SOURCE",
+        "unit": "mm",
+        "source": "docs/23_ARMREST_CAD_CANON_v0.7.md"
+      },
+      "laminate_length": {
+        "value": 250,
+        "status": "VERIFIED_SOURCE",
+        "unit": "mm",
+        "source": "docs/23_ARMREST_CAD_CANON_v0.7.md"
+      },
+      "pocket_clearance_per_side": {
+        "value": 0.5,
+        "status": "PROPOSED",
+        "unit": "mm",
+        "source": "docs/23_ARMREST_CAD_CANON_v0.7.md"
+      },
+      "live_offset_source": {
+        "value": null,
+        "status": "UNKNOWN",
+        "unit": "object",
+        "source": "docs/23_ARMREST_CAD_CANON_v0.7.md",
+        "note": "Missing in native file"
+      },
+      "laminate_pocket_correct_contour": {
+        "value": null,
+        "status": "UNKNOWN",
+        "unit": "geometry",
+        "source": "docs/23_ARMREST_CAD_CANON_v0.7.md",
+        "note": "Current external reference is Mousepad_Pocket, not Laminate_Insert_Master."
+      },
+      "m6_centers_cad_x": {
+        "value": [
+          272,
+          302
+        ],
+        "status": "VERIFIED_SOURCE",
+        "unit": "mm",
+        "source": "docs/23_ARMREST_CAD_CANON_v0.7.md",
+        "note": "Unmachined reference points; final dual-guide design unresolved."
+      },
+      "m6_pitch_candidate": {
+        "value": 30,
+        "status": "PROPOSED",
+        "unit": "mm",
+        "source": "docs/23_ARMREST_CAD_CANON_v0.7.md"
+      },
+      "m6_pitch_previous": {
+        "value": 27.6,
+        "status": "LEGACY",
+        "unit": "mm",
+        "source": "docs/23_ARMREST_CAD_CANON_v0.7.md",
+        "note": "Retain historical proposal, not active manufacturing."
+      },
+      "single_guide_projection": {
+        "value": [
+          50,
+          18,
+          200
+        ],
+        "status": "VERIFIED_SOURCE",
+        "unit": "mm",
+        "source": "docs/23_ARMREST_CAD_CANON_v0.7.md",
+        "note": "Width/thickness and proposed vertical length, not new dual guide."
+      },
+      "head_seat_floor_example": {
+        "value": 3.5,
+        "status": "TEST_ONLY",
+        "unit": "mm",
+        "source": "docs/23_ARMREST_CAD_CANON_v0.7.md",
+        "note": "Not approved."
+      },
+      "crosshead_fastening": {
+        "value": null,
+        "status": "UNKNOWN",
+        "unit": "geometry",
+        "source": "docs/23_ARMREST_CAD_CANON_v0.7.md"
+      },
+      "cad_to_assembly_transform": {
+        "value": null,
+        "status": "UNKNOWN",
+        "unit": "transform",
+        "source": "docs/23_ARMREST_CAD_CANON_v0.7.md",
+        "note": "Proposed normalized u=500-Xcad, v=Ycad-axis; translation/sign to be determined."
+      }
+    }
+  },
+  "cad_workflow_v1": {
+    "specification": "docs/23_ARMREST_CAD_CANON_v0.7.md",
+    "status": "ACTIVE_WORKFLOW",
+    "manufacturing_release": "BLOCKED",
+    "environment": "existing DOT cloud machine",
+    "reported_capabilities": {
+      "freecad": "1.0",
+      "cadquery": "2.7",
+      "build123d": "available, version unknown",
+      "test": "DOT reported 20x30x10 FCStd save/reopen/validity PASS; not independently verified on DOT"
+    },
+    "master": "FreeCAD FCStd",
+    "derived": [
+      "STEP",
+      "STL preview",
+      "HTML/SVG/WebGL"
+    ],
+    "motion_grid": {
+      "h_mm": [
+        0,
+        25,
+        50,
+        75,
+        100
+      ],
+      "s_mm": [
+        0,
+        25,
+        50,
+        75,
+        100
+      ],
+      "theta_deg": [
+        0,
+        15,
+        30,
+        45,
+        60,
+        75,
+        90
+      ],
+      "combinations_per_side": 175,
+      "status": "PLANNED_NOT_EXECUTED"
+    },
+    "gate_status": {
+      "G0": "CANON_UPDATED_MODEL_DECISIONS_PENDING",
+      "G1A": "VERIFIED_SOURCE",
+      "G1B": "BLOCKED",
       "G2": "NOT_STARTED",
       "G3": "NOT_STARTED",
       "G4": "BLOCKED"
