@@ -29,3 +29,10 @@
 - [v0.2c MKBN integráció](17_MKBN_INTEGRATION_v0.2c.md)
 - [v0.2d alsó bekötés](18_MKBN_LOWER_MOUNT_REVIEW_v0.2d.md)
 - [v0.2e belső bekötés](19_MKBN_INWARD_MOUNT_SCREENING_v0.2e.md)
+
+## Aktuális karfa és natív CAD belépési pont
+- [Aktív karfa CAD és DOT kánon v0.7](23_ARMREST_CAD_CANON_v0.7.md)
+- [Örökölt mechanikai specifikáció v0.6](22_ARMREST_MECHANISM_v0.6.md)
+- [Gépi paraméterjegyzék és CAD kapuk](../params/master.json)
+
+A v0.7 a v0.6 kiegészítése; eltérő régi CAD és csavarméretek esetén a v0.7 konfliktusjegyzéke irányadó. Gyártás BLOCKED.
