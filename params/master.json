@@ -452,7 +452,8 @@
         "value": null,
         "status": "UNKNOWN",
         "unit": "coordinates",
-        "source": "2026-12-29 user decision"
+        "source": "2026-12-29 user decision",
+        "note": "Manufacturer source local hole layout now recorded in hardware_preparation_v08.hinge_reference; assembly axis transform and final mounting holes UNKNOWN."
       },
       "housing_outline": {
         "value": null,
@@ -838,6 +839,38 @@
       "BOM",
       "test record"
     ],
-    "execution": "NOT_STARTED"
+    "execution": "NOT_STARTED",
+    "hinge_reference": {
+      "status": "VERIFIED_SOURCE",
+      "candidate": "Häfele DHB 1212 926.98.000",
+      "drawing_url": "https://www.haefele.at/prod-live/static/WFS/Haefele-HAU-Site/-/Haefele/de_AT/pim/images/default/dimd-04337926.jpg",
+      "overall_mm": [
+        76,
+        76
+      ],
+      "leaf_thickness_mm": 3,
+      "knuckle_od_mm": 14,
+      "hole_nominal_mm": 6,
+      "holes_per_leaf": 3,
+      "coordinate_system": "u inward from outer leaf edge, z upward from bottom edge, mm",
+      "hole_centers_local_mm": [
+        [
+          8,
+          8
+        ],
+        [
+          15,
+          38
+        ],
+        [
+          8,
+          68
+        ]
+      ],
+      "other_leaf": "mirrored",
+      "mount_transform": null,
+      "manufacturing_hole_diameter": null,
+      "note": "Manufacturer product family drawing; verify actual article, tolerance, countersink and single hinge cantilever capacity. Not manufacturing approval."
+    }
   }
 }
